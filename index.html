@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,21 +12,125 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root{--bg:#090d18;--panel:#101827;--panel2:#0d1422;--line:#243149;--text:#eef3ff;--muted:#a3afc4;--cyan:#69e0d0;--blue:#8aaeff;--gold:#f3c979;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 78% 4%,#15243b 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
-    header{position:sticky;top:0;z-index:10;background:#090d18df;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--cyan)}nav{display:flex;gap:25px;color:var(--muted);font-size:.86rem}nav a:hover{color:var(--cyan)}.nav-cta,.btn{border:1px solid #42616b;border-radius:8px;padding:11px 16px;color:var(--cyan);font-weight:700;font-size:.85rem}.menu{display:none;background:none;color:var(--text);border:0;font-size:1.5rem}
-    .hero{padding:100px 0 86px;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}.eyebrow{display:flex;gap:12px;align-items:center;margin-bottom:24px}.eyebrow:before{content:"";height:1px;width:38px;background:var(--cyan)}h1{font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.04;letter-spacing:-.065em;margin:0 0 25px;max-width:790px}h1 em{font-style:normal;color:var(--cyan)}.lead{font-size:1.12rem;color:#bdc8da;max-width:690px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn.primary{background:var(--cyan);color:#071319;border-color:var(--cyan)}.availability{margin-top:28px;color:var(--muted);font-size:.84rem}.availability i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#6fe0a4;margin-right:9px;box-shadow:0 0 12px #6fe0a4}
-    .orbit{border:1px solid var(--line);border-radius:18px;padding:26px;background:linear-gradient(145deg,#142238,#0c1321 65%);box-shadow:0 25px 90px #0005;position:relative;overflow:hidden}.orbit:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #69e0d033;border-radius:50%;right:-90px;top:-100px;box-shadow:0 0 0 28px #69e0d00b,0 0 0 58px #69e0d008}.orbit-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.status{font: .7rem "DM Mono";color:var(--cyan);border:1px solid #69e0d044;padding:6px 9px;border-radius:20px}.stack{display:grid;gap:10px;position:relative;z-index:1}.stack-item{display:flex;justify-content:space-between;align-items:center;padding:14px 15px;background:#ffffff08;border:1px solid #ffffff12;border-radius:9px}.stack-item strong{font-size:.88rem}.stack-item small{color:var(--muted);font: .68rem "DM Mono"}.stack-item b{font-size:.72rem;color:var(--cyan);font-weight:500}
-    section{padding:82px 0;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:35px}h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.055em;line-height:1.1;margin:10px 0 0}.section-intro{max-width:480px;color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.stat{background:linear-gradient(145deg,#121e30,#0d1421);border:1px solid var(--line);border-radius:12px;padding:23px}.stat strong{display:block;font-size:2.15rem;letter-spacing:-.06em;color:var(--cyan)}.stat span{color:var(--muted);font-size:.82rem}
-    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.quote{font-size:1.65rem;line-height:1.35;letter-spacing:-.04em;color:#dfe9fb;border-left:2px solid var(--cyan);padding-left:23px;margin:0}.about-copy{color:var(--muted)}.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.pill{font: .72rem "DM Mono";border:1px solid var(--line);border-radius:5px;padding:7px 10px;color:#c4d0e4}
-    .case{background:linear-gradient(145deg,#111e31,#0b1320);border:1px solid #2c4357;border-radius:18px;overflow:hidden}.case-top{padding:34px 36px 27px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:25px}.case-top h3{font-size:2rem;letter-spacing:-.05em;margin:7px 0}.case-top p{color:var(--muted);max-width:720px;margin:0}.case-tag{align-self:start;border:1px solid #69e0d055;color:var(--cyan);border-radius:6px;padding:7px 10px;font: .68rem "DM Mono";white-space:nowrap}.case-body{padding:30px 36px;display:grid;grid-template-columns:1fr 1fr;gap:36px}.case-body h4{margin:0 0 12px}.case-body p,.case-body li{color:var(--muted);font-size:.9rem}.case-body ul{padding-left:19px;margin:8px 0}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}.flow span{font: .7rem "DM Mono";padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#ffffff06}.flow i{color:var(--cyan);font-style:normal}.note{margin:0 36px 30px;padding:13px 16px;border-left:2px solid var(--gold);background:#f3c9790c;color:#c9c2b2;font-size:.82rem}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:24px}.card .num{font: .75rem "DM Mono";color:var(--cyan)}.card h3{margin:14px 0 9px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.87rem}.card .result{display:block;color:var(--text);margin-top:17px;font-size:.83rem}
-    .experience{display:grid;grid-template-columns:180px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--line)}.experience time{font: .75rem "DM Mono";color:var(--cyan)}.experience h3{margin:0;font-size:1.1rem}.experience .company{color:var(--muted);font-size:.86rem}.experience p{color:var(--muted);font-size:.9rem;margin:10px 0 0;max-width:850px}
-    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{padding:20px;background:var(--panel2);border:1px solid var(--line);border-radius:10px}.skill h3{font-size:.92rem;margin:0 0 12px}.skill p{font-size:.8rem;color:var(--muted);margin:0}
-    .contact{background:linear-gradient(145deg,#14263a,#0d1421);border:1px solid #31465d;border-radius:18px;padding:42px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact h2{max-width:650px}.contact p{color:var(--muted)}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
-    footer{padding:30px 0;color:#77849a;font-size:.76rem}.foot{display:flex;justify-content:space-between;gap:20px}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;padding:75px 0}.orbit{max-width:600px}.stats{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.section-head{display:block}.section-intro{margin-top:16px}.case-top{display:block}.case-tag{display:inline-block;margin-top:18px}.case-body{grid-template-columns:1fr}}
-    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#0b1220;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:60px 0}.stats,.cards,.skills{grid-template-columns:1fr 1fr}.stat{padding:17px}.stat strong{font-size:1.7rem}section{padding:62px 0}.case-top,.case-body{padding:24px}.note{margin:0 24px 24px}.experience{grid-template-columns:1fr;gap:8px}.contact{padding:27px;display:block}.contact-links{margin-top:20px}.foot{display:block}.foot span{display:block;margin-top:8px}}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 78% 4%,#15243b 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:10;background:#090d18df;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:-.04em}
+    .brand span{color:var(--cyan)}
+    nav{display:flex;gap:25px;color:var(--muted);font-size:.86rem}
+    nav a:hover{color:var(--cyan)}
+    .nav-cta,.btn{border:1px solid #42616b;border-radius:8px;padding:11px 16px;color:var(--cyan);font-weight:700;font-size:.85rem}
+    .menu{display:none;background:none;color:var(--text);border:0;font-size:1.5rem}
+    .hero{padding:100px 0 86px;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+    .eyebrow{display:flex;gap:12px;align-items:center;margin-bottom:24px}
+    .eyebrow:before{content:"";height:1px;width:38px;background:var(--cyan)}
+    h1{font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.04;letter-spacing:-.065em;margin:0 0 25px;max-width:790px}
+    h1 em{font-style:normal;color:var(--cyan)}
+    .lead{font-size:1.12rem;color:#bdc8da;max-width:690px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn.primary{background:var(--cyan);color:#071319;border-color:var(--cyan)}
+    .availability{margin-top:28px;color:var(--muted);font-size:.84rem}
+    .availability i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#6fe0a4;margin-right:9px;box-shadow:0 0 12px #6fe0a4}
+    .orbit{border:1px solid var(--line);border-radius:18px;padding:26px;background:linear-gradient(145deg,#142238,#0c1321 65%);box-shadow:0 25px 90px #0005;position:relative;overflow:hidden}
+    .orbit:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #69e0d033;border-radius:50%;right:-90px;top:-100px;box-shadow:0 0 0 28px #69e0d00b,0 0 0 58px #69e0d008}
+    .orbit-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+    .status{font:.7rem "DM Mono";color:var(--cyan);border:1px solid #69e0d044;padding:6px 9px;border-radius:20px}
+    .stack{display:grid;gap:10px;position:relative;z-index:1}
+    .stack-item{display:flex;justify-content:space-between;align-items:center;padding:14px 15px;background:#ffffff08;border:1px solid #ffffff12;border-radius:9px}
+    .stack-item strong{font-size:.88rem}
+    .stack-item small{color:var(--muted);font:.68rem "DM Mono"}
+    .stack-item b{font-size:.72rem;color:var(--cyan);font-weight:500}
+    section{padding:82px 0;border-top:1px solid #ffffff10}
+    .section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:35px}
+    h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.055em;line-height:1.1;margin:10px 0 0}
+    .section-intro{max-width:480px;color:var(--muted);margin:0}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+    .stat{background:linear-gradient(145deg,#121e30,#0d1421);border:1px solid var(--line);border-radius:12px;padding:23px}
+    .stat strong{display:block;font-size:2.15rem;letter-spacing:-.06em;color:var(--cyan)}
+    .stat span{color:var(--muted);font-size:.82rem}
+
+    /* Executive profile photo */
+    .about-grid{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.5fr);gap:42px;align-items:start}
+    .about-photo{display:block;width:100%;max-width:330px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:16px;border:1px solid #69e0d055;box-shadow:0 20px 55px #0006}
+    .quote{font-size:1.65rem;line-height:1.35;letter-spacing:-.04em;color:#dfe9fb;border-left:2px solid var(--cyan);padding-left:23px;margin:0 0 24px}
+    .about-copy{color:var(--muted)}
+    .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .pill{font:.72rem "DM Mono";border:1px solid var(--line);border-radius:5px;padding:7px 10px;color:#c4d0e4}
+
+    .case{background:linear-gradient(145deg,#111e31,#0b1320);border:1px solid #2c4357;border-radius:18px;overflow:hidden}
+    .case-top{padding:34px 36px 27px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:25px}
+    .case-top h3{font-size:2rem;letter-spacing:-.05em;margin:7px 0}
+    .case-top p{color:var(--muted);max-width:720px;margin:0}
+    .case-tag{align-self:start;border:1px solid #69e0d055;color:var(--cyan);border-radius:6px;padding:7px 10px;font:.68rem "DM Mono";white-space:nowrap}
+    .case-body{padding:30px 36px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+    .case-body h4{margin:0 0 12px}
+    .case-body p,.case-body li{color:var(--muted);font-size:.9rem}
+    .case-body ul{padding-left:19px;margin:8px 0}
+    .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+    .flow span{font:.7rem "DM Mono";padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:#ffffff06}
+    .flow i{color:var(--cyan);font-style:normal}
+    .note{margin:0 36px 30px;padding:13px 16px;border-left:2px solid var(--gold);background:#f3c9790c;color:#c9c2b2;font-size:.82rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:24px}
+    .card .num{font:.75rem "DM Mono";color:var(--cyan)}
+    .card h3{margin:14px 0 9px;font-size:1.08rem}
+    .card p{margin:0;color:var(--muted);font-size:.87rem}
+    .card .result{display:block;color:var(--text);margin-top:17px;font-size:.83rem}
+    .experience{display:grid;grid-template-columns:180px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--line)}
+    .experience time{font:.75rem "DM Mono";color:var(--cyan)}
+    .experience h3{margin:0;font-size:1.1rem}
+    .experience .company{color:var(--muted);font-size:.86rem}
+    .experience p{color:var(--muted);font-size:.9rem;margin:10px 0 0;max-width:850px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+    .skill{padding:20px;background:var(--panel2);border:1px solid var(--line);border-radius:10px}
+    .skill h3{font-size:.92rem;margin:0 0 12px}
+    .skill p{font-size:.8rem;color:var(--muted);margin:0}
+    .contact{background:linear-gradient(145deg,#14263a,#0d1421);border:1px solid #31465d;border-radius:18px;padding:42px;display:flex;justify-content:space-between;gap:30px;align-items:center}
+    .contact h2{max-width:650px}
+    .contact p{color:var(--muted)}
+    .contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:30px 0;color:#77849a;font-size:.76rem}
+    .foot{display:flex;justify-content:space-between;gap:20px}
+
+    @media(max-width:850px){
+      .hero{grid-template-columns:1fr;padding:75px 0}
+      .orbit{max-width:600px}
+      .stats{grid-template-columns:repeat(2,1fr)}
+      .about-grid{grid-template-columns:1fr}
+      .about-photo{max-width:260px}
+      .cards{grid-template-columns:1fr 1fr}
+      .skills{grid-template-columns:1fr 1fr}
+      .section-head{display:block}
+      .section-intro{margin-top:16px}
+      .case-top{display:block}
+      .case-tag{display:inline-block;margin-top:18px}
+      .case-body{grid-template-columns:1fr}
+    }
+    @media(max-width:600px){
+      .wrap{width:min(var(--max),calc(100% - 30px))}
+      .nav{height:66px}
+      nav{display:none;position:absolute;top:66px;left:0;right:0;background:#0b1220;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}
+      nav.open{display:flex}
+      .menu{display:block}
+      .nav-cta{display:none}
+      .hero{padding:60px 0}
+      .stats,.cards,.skills{grid-template-columns:1fr 1fr}
+      .stat{padding:17px}
+      .stat strong{font-size:1.7rem}
+      section{padding:62px 0}
+      .case-top,.case-body{padding:24px}
+      .note{margin:0 24px 24px}
+      .experience{grid-template-columns:1fr;gap:8px}
+      .contact{padding:27px;display:block}
+      .contact-links{margin-top:20px}
+      .foot{display:block}
+      .foot span{display:block;margin-top:8px}
+    }
   </style>
 </head>
 <body>
@@ -33,7 +138,11 @@
   <div class="wrap nav">
     <a class="brand" href="#top">SN<span>.</span></a>
     <nav id="nav">
-      <a href="#about">Profile</a><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a>
+      <a href="#about">Profile</a>
+      <a href="#work">Case studies</a>
+      <a href="#experience">Experience</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#contact">Contact</a>
     </nav>
     <a class="nav-cta" href="Sumesh_Nimje_Resume.pdf" target="_blank" rel="noopener">View résumé ↗</a>
     <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
@@ -65,7 +174,10 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">Selected impact</div><h2>Outcomes over activity.</h2></div><p class="section-intro">A snapshot of measurable quality, automation and engineering outcomes delivered across enterprise product engagements.</p></div>
+      <div class="section-head">
+        <div><div class="mono">Selected impact</div><h2>Outcomes over activity.</h2></div>
+        <p class="section-intro">A snapshot of measurable quality, automation and engineering outcomes delivered across enterprise product engagements.</p>
+      </div>
       <div class="stats">
         <div class="stat"><strong>20+</strong><span>QA professionals led</span></div>
         <div class="stat"><strong>600+</strong><span>Automation test cases managed</span></div>
@@ -77,13 +189,24 @@
 
   <section id="about">
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">01 / Executive profile</div><h2>Quality as an engineering discipline.</h2></div></div>
+      <div class="section-head">
+        <div><div class="mono">01 / Executive profile</div><h2>Quality as an engineering discipline.</h2></div>
+      </div>
       <div class="about-grid">
-        <blockquote class="quote">“The goal is not simply to find defects. It is to build systems and teams that make quality measurable, repeatable and designed into delivery.”</blockquote>
+        <div>
+          <img class="about-photo" src="./profile.jpg" alt="Portrait of Sumesh Nimje" loading="lazy">
+        </div>
         <div class="about-copy">
+          <blockquote class="quote">“The goal is not simply to find defects. It is to build systems and teams that make quality measurable, repeatable and designed into delivery.”</blockquote>
           <p>My work sits at the intersection of engineering execution and quality strategy. I lead multi-project QE delivery, develop automation capabilities, guide risk-based testing and partner with engineering and product stakeholders to improve release confidence.</p>
           <p>I combine leadership of teams and delivery portfolios with practical experience across browser automation, API and integration testing, performance engineering, observability and AI-enabled voice workflows. I focus on connecting test signals to real business outcomes — especially where a system can appear successful while an underlying transaction has failed.</p>
-          <div class="pill-row"><span class="pill">15+ years experience</span><span class="pill">Multi-project delivery</span><span class="pill">Team leadership</span><span class="pill">AI quality engineering</span><span class="pill">Risk-based release governance</span></div>
+          <div class="pill-row">
+            <span class="pill">15+ years experience</span>
+            <span class="pill">Multi-project delivery</span>
+            <span class="pill">Team leadership</span>
+            <span class="pill">AI quality engineering</span>
+            <span class="pill">Risk-based release governance</span>
+          </div>
         </div>
       </div>
     </div>
@@ -91,10 +214,17 @@
 
   <section id="work">
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">02 / Featured implementation</div><h2>From conversation to verified outcome.</h2></div><p class="section-intro">A practical AI voice/IVR testing framework built to exercise conversational journeys and independently verify what the application actually did.</p></div>
+      <div class="section-head">
+        <div><div class="mono">02 / Featured implementation</div><h2>From conversation to verified outcome.</h2></div>
+        <p class="section-intro">A practical AI voice/IVR testing framework built to exercise conversational journeys and independently verify what the application actually did.</p>
+      </div>
       <article class="case">
         <div class="case-top">
-          <div><div class="mono">AI quality engineering · Healthcare voice / IVR</div><h3>SyntheticTest-Aqua</h3><p>An automation framework for validating end-to-end AI voice workflows — combining browser/test orchestration, telephony, scenario-driven conversations, transcript capture and LLM-assisted semantic evaluation.</p></div>
+          <div>
+            <div class="mono">AI quality engineering · Healthcare voice / IVR</div>
+            <h3>SyntheticTest-Aqua</h3>
+            <p>An automation framework for validating end-to-end AI voice workflows — combining browser/test orchestration, telephony, scenario-driven conversations, transcript capture and LLM-assisted semantic evaluation.</p>
+          </div>
           <span class="case-tag">IMPLEMENTED FRAMEWORK</span>
         </div>
         <div class="case-body">
@@ -118,11 +248,14 @@
               <li>RAG response relevance, hallucination risks and prompt-injection scenarios.</li>
               <li>Whether the backend transaction matches what the AI told the caller.</li>
             </ul>
-            <div class="flow"><span>Scenario JSON</span><i>→</i><span>Playwright</span><i>→</i><span>Twilio / Voice</span><i>→</i><span>Transcript</span><i>→</i><span>Grok evaluation</span></div>
+            <div class="flow">
+              <span>Scenario JSON</span><i>→</i><span>Playwright</span><i>→</i><span>Twilio / Voice</span><i>→</i><span>Transcript</span><i>→</i><span>Grok evaluation</span>
+            </div>
           </div>
         </div>
         <p class="note"><strong>Quality principle:</strong> LLM evaluation is used for semantic checks such as intent and response relevance. Critical business outcomes are verified independently through deterministic API / workflow assertions — a conversational “success” is not treated as proof that the transaction succeeded.</p>
       </article>
+
       <div class="cards" style="margin-top:16px">
         <article class="card"><span class="num">CASE 01</span><h3>Non-deterministic AI validation</h3><p>Scenario-driven semantic evaluation rather than brittle exact-string matching, with expected intent, context and business outcome defined per journey.</p><span class="result">24h → 6h manual voice-testing effort · 75% reduction</span></article>
         <article class="card"><span class="num">CASE 02</span><h3>Silent-failure detection</h3><p>Independent verification of appointment state to catch gaps between a voice agent’s confirmation and the actual downstream workflow result.</p><span class="result">Conversation + transaction validation</span></article>
@@ -133,7 +266,9 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">03 / Engineering outcomes</div><h2>Improving the system, not just the test suite.</h2></div></div>
+      <div class="section-head">
+        <div><div class="mono">03 / Engineering outcomes</div><h2>Improving the system, not just the test suite.</h2></div>
+      </div>
       <div class="cards">
         <article class="card"><span class="num">AUTOMATION</span><h3>Regression acceleration</h3><p>Built and managed an automation portfolio of 600+ test cases, improving repeatability and reducing the regression cycle.</p><span class="result">~48 hours → ~8 hours</span></article>
         <article class="card"><span class="num">API / CI-CD</span><h3>Automated end-to-end coverage</h3><p>At Optimus, automated 2,600+ API end-to-end cases and integrated execution into CI/CD pipelines.</p><span class="result">Manual regression: ~2 weeks → ~10 hours</span></article>
@@ -147,16 +282,34 @@
 
   <section id="experience">
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">04 / Career</div><h2>Leadership grounded in delivery.</h2></div></div>
-      <div class="experience"><time>APR 2022 — FEB 2027*</time><div><h3>Project Lead – Quality Engineering</h3><div class="company">ThinkSys Software Pvt. Ltd. · Noida</div><p>Leading QE delivery across multiple concurrent projects and a team of 20+ QA professionals. Driving automation strategy, test planning, quality governance, stakeholder alignment, performance validation and team development.</p></div></div>
-      <div class="experience"><time>PREVIOUS ROLES</time><div><h3>Quality Engineering / QA Leadership</h3><div class="company">Optimus · Asergis · Other product and enterprise engagements</div><p>Delivered automation, API testing, regression acceleration, performance validation and production-quality improvements across telecom, healthcare, sports and data-intensive applications.</p></div></div>
+      <div class="section-head">
+        <div><div class="mono">04 / Career</div><h2>Leadership grounded in delivery.</h2></div>
+      </div>
+      <div class="experience">
+        <time>APR 2022 — FEB 2027*</time>
+        <div>
+          <h3>Project Lead – Quality Engineering</h3>
+          <div class="company">ThinkSys Software Pvt. Ltd. · Noida</div>
+          <p>Leading QE delivery across multiple concurrent projects and a team of 20+ QA professionals. Driving automation strategy, test planning, quality governance, stakeholder alignment, performance validation and team development.</p>
+        </div>
+      </div>
+      <div class="experience">
+        <time>PREVIOUS ROLES</time>
+        <div>
+          <h3>Quality Engineering / QA Leadership</h3>
+          <div class="company">Optimus · Asergis · Other product and enterprise engagements</div>
+          <p>Delivered automation, API testing, regression acceleration, performance validation and production-quality improvements across telecom, healthcare, sports and data-intensive applications.</p>
+        </div>
+      </div>
       <p style="color:var(--muted);font-size:.75rem">*Dates reflect the planned employment end date supplied for this portfolio. Please update if the final relieving date changes.</p>
     </div>
   </section>
 
   <section id="capabilities">
     <div class="wrap">
-      <div class="section-head"><div><div class="mono">05 / Capabilities</div><h2>Strategy with technical depth.</h2></div></div>
+      <div class="section-head">
+        <div><div class="mono">05 / Capabilities</div><h2>Strategy with technical depth.</h2></div>
+      </div>
       <div class="skills">
         <div class="skill"><h3>Automation engineering</h3><p>Playwright · Selenium · TestSigma · Cucumber · Mocha · JavaScript / TypeScript</p></div>
         <div class="skill"><h3>API & integration</h3><p>Postman · REST API testing · Runscope · CI-integrated E2E validation · SQL</p></div>
@@ -173,13 +326,25 @@
   <section id="contact">
     <div class="wrap">
       <div class="contact">
-        <div><div class="mono">06 / Connect</div><h2>Let’s make quality a competitive advantage.</h2><p>Open to conversations about Quality Engineering leadership, AI quality, automation transformation and performance engineering.</p></div>
-        <div class="contact-links"><a class="btn primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sumeshnimje%40gmail.com&amp;su=Professional%20Discussion%20%E2%80%93%20Quality%20Engineering%20Leadership" target="_blank" rel="noopener">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/sumesh-nimje/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+        <div>
+          <div class="mono">06 / Connect</div>
+          <h2>Let’s make quality a competitive advantage.</h2>
+          <p>Open to conversations about Quality Engineering leadership, AI quality, automation transformation and performance engineering.</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sumeshnimje%40gmail.com&amp;su=Professional%20Discussion%20%E2%80%93%20Quality%20Engineering%20Leadership" target="_blank" rel="noopener">Email me ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/sumesh-nimje/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
       </div>
     </div>
   </section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Sumesh Nimje. Built around engineering outcomes.</span><span>Delhi NCR, India · <a href="mailto:sumeshnimje@gmail.com">sumeshnimje@gmail.com</a></span></div></footer>
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Sumesh Nimje. Built around engineering outcomes.</span>
+    <span>Delhi NCR, India · <a href="mailto:sumeshnimje@gmail.com">sumeshnimje@gmail.com</a></span>
+  </div>
+</footer>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
   const menu = document.getElementById('menu'), nav = document.getElementById('nav');
